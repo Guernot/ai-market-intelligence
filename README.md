@@ -1,5 +1,11 @@
 # AI Market Intelligence & Strategic Monitoring
 
+> **Portfolio case study** · [View the full portfolio](https://guernot.github.io/#case-market) · [Market monitoring workspace](https://guernot.github.io/ai-market-intelligence/)
+>
+> **Business challenge:** Transparent market and opportunity prioritisation  
+> **Demonstration:** Evidence provenance, confidence adjustment and analyst decisions.  
+> **Synthetic reference:** 14 fictional opportunities · 41 fictional evidence records · 8 markets
+
 **Evidence-led opportunity prioritisation | Competitive intelligence | Strategic monitoring | Optional AI-assisted review**
 
 An independent portfolio project by **Guernot Exantus** (Revenue Operations, BI and business automation). A practical example of converting a research register into a transparent, actionable decision-support workspace.

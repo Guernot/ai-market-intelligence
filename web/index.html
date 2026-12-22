@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Market Intelligence Monitor | Guernot Exantus</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="demo.js"></script><script defer src="engine.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to workspace</a>
+<header class="top">
+ <a class="brand" href="./"><span class="brandmark">MI</span><span>Market<span class="brand-light"> intelligence</span><small>STRATEGIC MONITOR</small></span></a>
+ <nav aria-label="Main navigation">
+ <button class="nav active" data-view="radar" aria-current="page">Opportunity radar</button><button class="nav" data-view="evidence">Evidence register</button><button class="nav" data-view="brief">Executive brief</button><button class="nav" data-view="directory">Source directory</button>
+ </nav>
+ <div class="toplinks"><span id="mode">Synthetic case study</span><a href="https://github.com/Guernot/ai-market-intelligence" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+</header>
+<main id="main">
+ <section class="hero">
+ <div><p class="eyebrow">AFRICA · EUROPE | BUSINESS DEVELOPMENT</p><h1>Strategic opportunity monitor</h1><p id="context">Screen commercial signals, inspect independent evidence and prioritise follow-up.</p></div>
+ <div class="actions"><button id="new-workspace" class="secondary">New workspace</button><button id="load" class="secondary">Import JSON</button><button id="save" class="secondary">Export dataset</button><button id="add-opp" class="primary">＋ Add opportunity</button><input type="file" hidden id="file" accept=".json,application/json"></div>
+ </section>
+ <div class="notice" id="notice">SIMULATION · All displayed opportunities, buyers, dates, values and evidence are invented. Real reference portals are listed separately. No live monitoring is running.</div>
+ <div id="toast" role="status" aria-live="polite"></div>
+ <section class="filters" aria-label="Workspace filters">
+ <div class="filter"><label for="search">Search signals</label><input type="search" id="search" placeholder="Market, title, sector…"></div>
+ <div class="filter"><label for="market">Market</label><select id="market"><option value="">All markets</option></select></div>
+ <div class="filter"><label for="sector">Sector</label><select id="sector"><option value="">All sectors</option></select></div>
+ <div class="filter"><label for="kind">Signal type</label><select id="kind"><option value="">All types</option></select></div>
+ <div class="filter"><label for="status">Follow-up</label><select id="status"><option value="">All statuses</option></select></div>
+ <div class="filter"><label for="asof">As-of date</label><input type="date" id="asof" required></div>
+ <button id="reset" class="text-button">Reset filters</button>
+ </section>
+ <div id="content" aria-live="polite"></div>
+ <footer>Independent portfolio project by <a href="https://github.com/Guernot">Guernot Exantus</a> · Revenue Operations / Business Intelligence · <a href="https://github.com/Guernot/ai-market-intelligence/blob/main/docs/methodology.md">Scoring & limitations</a> · Browser-only workspace, no transmission or persistent storage.</footer>
+</main>
+<dialog id="modal"><form id="modal-form"><div class="dialog-head"><h2 id="dialog-title"></h2><button type="button" id="close-modal" class="text-button" aria-label="Close dialog">✕</button></div><div id="dialog-body"></div><p class="error" id="dialog-error" role="alert"></p><div class="dialog-actions"><button type="button" class="secondary" id="cancel-modal">Cancel</button><button type="submit" class="primary" id="dialog-submit">Save</button></div></form></dialog>
+</body></html>
